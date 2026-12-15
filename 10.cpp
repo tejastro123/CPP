@@ -43,6 +43,7 @@
 
 //kadane's algorithm
 #include<iostream>
+#include<climits>
 using namespace std;
 int main()
 {
